@@ -1,0 +1,17 @@
+# npm
+node_modules
+*.log
+*.gz
+
+# Yarn
+yarn-error.log
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Coverage
+.nyc_output
+coverage

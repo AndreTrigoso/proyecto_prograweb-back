@@ -1,0 +1,23 @@
+{
+  "name": "cafeterias-ulima-backend",
+  "version": "1.0.0",
+  "description": "API REST para el Sistema de Pedidos Anticipados en Cafeterías del Campus (ULima)",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "node index.js",
+    "init": "node index.js --init",
+    "migrate": "node src/data/migrate.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "pg": "^8.14.1",
+    "sequelize": "^6.37.7"
+  }
+}
