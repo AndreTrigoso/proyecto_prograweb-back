@@ -1,0 +1,29 @@
+GET http://localhost:3005/valoraciones
+
+###
+
+GET http://localhost:3005/valoraciones/local/1
+
+###
+
+GET http://localhost:3005/valoraciones/comensal/2
+
+###
+
+POST http://localhost:3005/valoraciones
+Content-Type: application/json
+
+{
+  "pedidoId": 7,
+  "comensalId": 2,
+  "localId": 1,
+  "puntajeLocal": 5,
+  "comentarioLocal": "Muy buena atención y súper rápido.",
+  "productos": [
+    {
+      "productoId": 3,
+      "puntaje": 5,
+      "comentario": "Excelente café."
+    }
+  ]
+}

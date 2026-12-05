@@ -1,0 +1,32 @@
+GET http://localhost:3005/locales
+
+###
+
+GET http://localhost:3005/locales/1
+
+###
+
+POST http://localhost:3005/locales
+Content-Type: application/json
+
+{
+  "nombreComercial": "Cafetería Pabellón W",
+  "ruc": "20998877665",
+  "sede": "Monterrico",
+  "ubicacionCampus": "Edificio W · piso 1",
+  "correo": "pabellonw@cafeteriasulima.pe",
+  "telefono": "4376767 anexo 3250",
+  "descripcion": "Café de especialidad y snacks saludables.",
+  "tiempoEstimadoMin": 10,
+  "estado": "abierto"
+}
+
+###
+
+PATCH http://localhost:3005/locales/1/estado
+Content-Type: application/json
+
+{
+  "estado": "suspendido",
+  "motivoSuspension": "Mantenimiento temporal de máquina de café."
+}

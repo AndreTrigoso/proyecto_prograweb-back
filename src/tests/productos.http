@@ -1,0 +1,46 @@
+GET http://localhost:3005/productos
+
+###
+
+GET http://localhost:3005/productos/1
+
+###
+
+GET http://localhost:3005/productos/local/1
+
+###
+
+POST http://localhost:3005/productos
+Content-Type: application/json
+
+{
+  "localId": 1,
+  "categoriaId": 2,
+  "nombre": "Triple de palta, huevo y tomate",
+  "descripcion": "Pan de molde suave con palta fresca, huevo duro y tomate.",
+  "precio": 8.50,
+  "fotografia": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500",
+  "tiempoPreparacionMin": 6,
+  "disponibilidad": "disponible",
+  "gruposOpciones": [
+    {
+      "nombre": "Tipo de pan",
+      "obligatorio": true,
+      "tipo": "unica",
+      "maxSeleccion": 1,
+      "opciones": [
+        { "nombre": "Pan blanco", "precioAdicional": 0 },
+        { "nombre": "Pan integral", "precioAdicional": 0.5 }
+      ]
+    }
+  ]
+}
+
+###
+
+PATCH http://localhost:3005/productos/1/disponibilidad
+Content-Type: application/json
+
+{
+  "disponibilidad": "disponible"
+}

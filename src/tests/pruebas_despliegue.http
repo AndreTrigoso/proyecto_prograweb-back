@@ -1,0 +1,25 @@
+@baseUrl = https://tu-backend.vercel.app
+
+### Healthcheck de la API desplegada
+GET {{baseUrl}}/
+
+### Listar locales con sus horarios y categorías
+GET {{baseUrl}}/locales
+
+### Listar productos con sus grupos de opciones
+GET {{baseUrl}}/productos
+
+### Listar pedidos con comensal, local y detalles
+GET {{baseUrl}}/pedidos
+
+### Listar usuarios
+GET {{baseUrl}}/usuarios
+
+### Iniciar sesión de prueba (comensal)
+POST {{baseUrl}}/usuarios/login
+Content-Type: application/json
+
+{
+  "correo": "mateo.rojas@aloe.ulima.edu.pe",
+  "password": "Ulima2026"
+}

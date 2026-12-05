@@ -1,0 +1,28 @@
+GET http://localhost:3005/categorias
+
+###
+
+GET http://localhost:3005/categorias/local/1
+
+###
+
+POST http://localhost:3005/categorias
+Content-Type: application/json
+
+{
+  "localId": 1,
+  "nombre": "Jugos Naturales"
+}
+
+###
+
+PUT http://localhost:3005/categorias/1
+Content-Type: application/json
+
+{
+  "nombre": "Cafés y Bebidas Calientes"
+}
+
+###
+
+DELETE http://localhost:3005/categorias/8

@@ -1,0 +1,42 @@
+GET http://localhost:3005/usuarios
+
+###
+
+GET http://localhost:3005/usuarios/1
+
+###
+
+GET http://localhost:3005/usuarios/rol/comensal
+
+###
+
+POST http://localhost:3005/usuarios/login
+Content-Type: application/json
+
+{
+  "correo": "mateo.rojas@aloe.ulima.edu.pe",
+  "password": "Ulima2026"
+}
+
+###
+
+POST http://localhost:3005/usuarios
+Content-Type: application/json
+
+{
+  "rol": "comensal",
+  "correo": "nuevo.alumno@aloe.ulima.edu.pe",
+  "password": "Ulima2026",
+  "telefono": "999 111 222",
+  "nombres": "Luis",
+  "apellidos": "Torres"
+}
+
+###
+
+PATCH http://localhost:3005/usuarios/1/bloqueo
+Content-Type: application/json
+
+{
+  "motivoBloqueo": "Prueba de bloqueo temporal"
+}
